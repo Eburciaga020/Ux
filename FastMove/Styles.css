@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0F172A, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.iphone {
+  width: 340px;
+  height: 700px;
+  background: #000;
+  border-radius: 45px;
+  padding: 12px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  background: #F9FAFB;
+  border-radius: 35px;
+  overflow: hidden;
+  position: relative;
+}
+
+.notch {
+  width: 130px;
+  height: 26px;
+  background: black;
+  border-radius: 18px;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.content {
+  padding: 45px 18px 80px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 6px;
+  color: #0F172A;
+  font-size: 20px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #64748B;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #E5E7EB;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+small {
+  font-size: 11px;
+  color: #EF4444;
+  display: block;
+  height: 14px;
+  margin-bottom: 6px;
+}
+
+.good-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 16px;
+  border: none;
+  background: #22C55E;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: 0.2s;
+}
+
+.good-btn:active {
+  transform: scale(0.97);
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.navbar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid #E5E7EB;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 22px;
+}
+
+.map {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(45deg, #CBD5F5, #E2E8F0);
+  border-radius: 18px;
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.map::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background-image: 
+    linear-gradient(#94A3B8 2px, transparent 2px),
+    linear-gradient(90deg, #94A3B8 2px, transparent 2px);
+  background-size: 40px 40px;
+  animation: moveMap 8s linear infinite;
+  opacity: 0.35;
+}
+
+.driver {
+  width: 14px;
+  height: 14px;
+  background: #22C55E;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  animation: drive 3s ease-in-out infinite alternate;
+}
+
+@keyframes moveMap {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-40px, -40px); }
+}
+
+@keyframes drive {
+  from { left: 20%; }
+  to { left: 70%; }
+}

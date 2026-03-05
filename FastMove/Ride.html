@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>FastMove - Viaje</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+<div class="iphone">
+  <div class="screen">
+    <div class="notch"></div>
+
+    <div class="content fade-in">
+      <h2>Solicitar viaje</h2>
+      <p class="subtitle">Buscando conductor cercano</p>
+
+      <div class="map slide-up">
+        <div class="driver"></div>
+      </div>
+
+      <form id="rideForm" class="slide-up">
+
+        <input type="text" id="origin" placeholder="Origen">
+        <small id="originMsg"></small>
+
+        <input type="text" id="destination" placeholder="Destino">
+        <small id="destMsg"></small>
+
+        <button class="good-btn">Buscar conductor</button>
+      </form>
+
+      <p id="rideSuccess"></p>
+    </div>
+
+    <div class="navbar">
+      <span onclick="window.location.href='home.html'">🏠</span>
+      <span>🚗</span>
+      <span>👤</span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

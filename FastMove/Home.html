@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>FastMove - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+<div class="iphone">
+  <div class="screen">
+    <div class="notch"></div>
+
+    <div class="content fade-in">
+      <h2>Hola, Edgar 👋</h2>
+      <p class="subtitle">¿Listo para moverte?</p>
+
+      <div class="map slide-up">
+        <div class="driver"></div>
+      </div>
+
+      <div class="card slide-up">
+        <p><strong>Viaje rápido</strong></p>
+        <p style="font-size:13px; color:#64748B;">Desde tu ubicación actual</p>
+        <button class="good-btn" onclick="goRide()">Solicitar ahora</button>
+      </div>
+
+      <div class="card slide-up">
+        <p><strong>Destinos frecuentes</strong></p>
+        <p>🏠 Casa</p>
+        <p>💼 Trabajo</p>
+        <p>🏋️ Gimnasio</p>
+      </div>
+
+      <div class="card slide-up">
+        <p><strong>Promoción activa</strong></p>
+        <p style="font-size:13px; color:#64748B;">20% de descuento en tu próximo viaje</p>
+      </div>
+    </div>
+
+    <div class="navbar">
+      <span>🏠</span>
+      <span onclick="goRide()">🚗</span>
+      <span>👤</span>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

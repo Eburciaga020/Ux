@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>FastMove - Registro</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="iphone">
+  <div class="screen">
+    <div class="notch"></div>
+
+    <div class="content fade-in">
+      <h2>Crear cuenta</h2>
+      <p class="subtitle">Regístrate para continuar</p>
+
+      <form id="registerForm" class="slide-up">
+
+        <input type="text" id="regName" placeholder="Nombre completo">
+        <small id="regNameMsg"></small>
+
+        <input type="email" id="regEmail" placeholder="Correo">
+        <small id="regEmailMsg"></small>
+
+        <input type="password" id="regPass" placeholder="Contraseña">
+        <small id="regPassMsg">Mínimo 8 caracteres</small>
+
+        <button class="good-btn">Crear cuenta</button>
+      </form>
+
+      <p id="regSuccess"></p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
